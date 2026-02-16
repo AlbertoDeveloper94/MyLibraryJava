@@ -1,7 +1,5 @@
 package org.example.Book;
 
-import org.w3c.dom.Text;
-
 public class Book {
     private String title;
     private String description;
